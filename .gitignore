@@ -1,0 +1,9 @@
+x01a-kernel.tar
+x01a-kernel.tar.gz
+*.apk
+*.mbn
+*.mdt
+*.bin
+*.tar
+*.tar.gz
+!README.md
